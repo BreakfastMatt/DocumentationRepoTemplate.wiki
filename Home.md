@@ -1,0 +1,1 @@
+Please visit the dedicated [GitHub page](https://breakfastmatt.github.io/DocumentationRepoTemplate/) for this repository.
